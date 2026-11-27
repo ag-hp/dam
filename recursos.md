@@ -72,3 +72,7 @@ https://markdownlivepreview.com/
     <a href="https://www.popularlibros.com/libro/new-english-for-information-technology-and-telecommunications_1748255"><img src="https://img.shields.io/badge/Libro-1E293B?style=for-the-badge&logo=readme&logoColor=white" alt="Libro"></a>
     <a href="https://www.wordreference.com/"><img src="https://img.shields.io/badge/WordReference-00529B?style=for-the-badge&logo=bookstack&logoColor=white" alt="Diccionario WordReference"></a>
 </p>
+
+<p align="center">
+    <a href="https://www.zoho.com/crm/"><img src="https://img.shields.io/badge/Zoho-C8232B?style=for-the-badge&logo=zoho&logoColor=white" alt="Zoho"></a>
+</p>
